@@ -6,21 +6,21 @@ export default function App() {
     <View style={styles.container}>
       {/* Image — รูปโปรไฟล์ */}
       <Image
-        source={require('@/assets/images/file.jpg')}
+        source={require('@/assets/images/LINE_20261202_151242.jpg')}
         style={styles.profileImage}
       />
 
       {/* Text — ชื่อ */}
-      <Text style={styles.nameText}>อดิศักดิ์ สวยกิจ</Text>
+      <Text style={styles.nameText}></Text>
 
       {/* Text — คำอธิบาย */}
-      <Text style={styles.descText}>ความรักก็เหมือน Face ที่กลับด้าน  มีอีด้สนแต่มองไม่เห็น</Text>
+      <Text style={styles.descText}></Text>
 
       {/* View — การ์ดข้อมูล */}
-      <View style={styles.cardView}>
-        <Text style={styles.cardText}>ห้อง BIT.1/5 เลขที่ 5</Text>
-        <Text style={styles.cardText}>Email: adisak.suaykit@e-tech.ac.th</Text>
-        <Text style={styles.cardText}>Phone: 0645902407</Text>
+      <View style={styles.cardView}>จิราภรณ์ สินสายรัทย์
+        <Text style={styles.cardText}>ห้อง BIT.1/5 เลขที่ 4</Text>
+        <Text style={styles.cardText}>Email: @e-tech.ac.th</Text>
+        <Text style={styles.cardText}>Phone: </Text>
       </View>
 
       {/* Text — หัวข้อ "ภาพกิจกรรม" */}
@@ -29,15 +29,15 @@ export default function App() {
       {/* View — แถวรูป */}
       <View style={styles.imageRow}>
         <Image
-          source={{ uri: "https://images.pexels.com/photos/30924264/pexels-photo-30924264/free-photo-of-serene-ocean-view-with-blue-skies-and-waves.jpeg?cs=tinysrgb&dpr=1&w=500" }}
+          source={{ uri: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAUad-cIaK7WuIw2McHx6EZe7l8MqnUV2lGnsALFbjGS61q6VuL3URkOo&s=10" }}
           style={styles.activityImage}
         />
         <Image
-          source={{ uri: "https://images.pexels.com/photos/33927121/pexels-photo-33927121.jpeg?cs=srgb&dl=pexels-veronika-kravchenko-2155849414-33927121.jpg&fm=jpg" }}
+          source={{ uri: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCb62MnoWB_mqwx6MAvRF632I70UuAzDwnglF67MhOMxTT2qHklPgKUyw&s=10" }}
           style={styles.activityImage}
         />
         <Image
-          source={{ uri: "https://static.vecteezy.com/system/resources/thumbnails/023/619/222/small/view-of-the-beautiful-cloud-forest-and-the-quindio-wax-palms-at-the-cocora-valley-located-in-salento-in-the-quindio-region-in-colombia-photo.jpg" }}
+          source={{ uri: "https://static.thairath.co.th/media/Dtbezn3nNUxytg04aviDizx1si5FYFvDG9G45pBofrx1Xh.jpg" }}
           style={styles.activityImage}
         />
       </View>
